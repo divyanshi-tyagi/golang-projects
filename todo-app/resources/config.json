@@ -1,0 +1,38 @@
+{
+    "local": {
+        "server": {
+            "port": 8080,
+            "environment": "local"
+        },
+        "postgres": {
+            "host": "localhost",
+            "port": 5432,
+            "user": "postgres",
+            "password": "Divyanshi@1",
+            "database": "todo_db",
+            "sslmode": "disable"
+        },
+        "mongo": {
+            "uri": "mongodb://localhost:27017",
+            "database": "todo_db"
+        },
+        "redis": {
+            "host": "localhost",
+            "port": 6379,
+            "password": "",
+            "db": 0
+        },
+        "jwt": {
+            "secret": "my_super_secret_key",
+            "expire_hours": 24
+        }
+    },
+    "dev": {
+       
+
+    },
+    
+    "prod": {
+       
+    }
+}    
